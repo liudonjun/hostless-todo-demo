@@ -3,7 +3,6 @@
 
 build:
   system: docker
-  dockerfile_path: "./Dockerfile"
 
 start_command: "npm start"
 
